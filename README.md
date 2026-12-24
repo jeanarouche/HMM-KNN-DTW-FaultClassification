@@ -7,3 +7,5 @@ labels)
 2 - HMM algorithm code (1 .R file)
 3 - KNN-DTW algorithm Code (1 .ZIP file) 
 4 - Shel script code (1 .sh file) 
+
+Publish: https://doi.org/10.5281/zenodo.25602915
