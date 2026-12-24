@@ -9,3 +9,9 @@ labels)
 4 - Shel script code (1 .sh file) 
 
 Publish: https://doi.org/10.5281/zenodo.25602915
+
+## Citation
+
+If you use this dataset, please cite:
+
+Arouche Freire, J. C. (2024). UFPAFaults: Short-circuit fault classification dataset for transmission lines [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602915
