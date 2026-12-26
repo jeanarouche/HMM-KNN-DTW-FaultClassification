@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or the UFPAFaults dataset, please cite it using the metadata below."
+title: "HMM-KNN-DTW-FaultClassification"
+authors:
+  - family-names: "Arouche Freire"
+    given-names: "Jean Carlos"
+    affiliation: "Universidade Federal Rural da Amazônia (UFRA)"
+doi: "10.5281/zenodo.25602915"
+date-released: 2024-01-01
+url: "https://github.com/jeanarouche/HMM-KNN-DTW-FaultClassification"
+preferred-citation:
+  type: article
+  title: "Transmission Line Fault Classification Using Hidden Markov Models"
+  authors:
+    - family-names: "Arouche Freire"
+      given-names: "Jean Carlos"
+  journal: "IEEE Access"
+  volume: 7
+  year: 2019
+  doi: "10.1109/ACCESS.2019.2934938"
