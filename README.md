@@ -21,7 +21,7 @@ https://doi.org/10.5281/zenodo.25602915
 If you use this dataset or code in your research, please cite:
 
 **Dataset (Zenodo):**  
-Arouche Freire, J. C. (2026). *UFPAFaults: Short-circuit fault classification dataset for transmission lines* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602915
+Arouche Freire, J. C. (2026). *UFPAFaults: Short-Circuit Fault Classification Dataset for Transmission lines* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25602915
 
 *Reference Article (IEEE Access, 2019):**  
 Arouche Freire, J. C. *et al.* (2019). *Transmission Line Fault Classification Using Hidden Markov Models*. IEEE Access, vol. 7. https://doi.org/10.1109/ACCESS.2019.2934938
